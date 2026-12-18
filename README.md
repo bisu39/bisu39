@@ -108,7 +108,7 @@
 
 * 📧 Email: biswajitr581@gmail.com
 * 💼 LinkedIn: [https://www.linkedin.com/in/biswajit-roy-dev/](https://www.linkedin.com/in/biswajit-roy-dev/)
-* 🌐 Portfolio: [https://bisuportfolio.netlify.app/](https://bisu39.github.io/Portfolio/)
+* 🌐 Portfolio: [https://bisuportfolio.netlify.app/](https://bisuportfolio.netlify.app/)
 * 🐙 GitHub: [https://github.com/bisu39](https://github.com/bisu39)
 
 ---
